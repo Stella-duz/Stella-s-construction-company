@@ -1,0 +1,165 @@
+*{   margin: 0;
+     padding: 0;
+     box-sizing: border-box;}
+ body {
+     display: flex;
+   background-color:#e6d2b7;
+     line-height: 1.6;}
+ .left{width:400px;
+     padding:1rem 1rem;}    
+ h1 {font-family: Bradley Hand ITC;
+     font-size:4rem;
+     font-weight: 700;
+    background:linear-gradient(to right,#2a4b7c,#4a90e2);
+    background-clip: text;
+    color:transparent;
+     margin-bottom: 0.3rem;
+     text-align: center;
+     letter-spacing: 2px;}
+ h2 {font-family: Bradley Hand ITC;
+     font-size: 3.5rem;
+     font-weight: bold;
+    background:linear-gradient(to right,#2a4b7c,#4a90e2);
+    background-clip: text;
+    color:transparent;
+     margin-bottom: 1.3rem;
+     text-align: center;
+     letter-spacing:-0.1em;}
+ h3{font-family: Blackadder ITC;
+    color:#2A76E8;
+    font-weight: 300;
+    font-size:2.1rem;
+    letter-spacing: 0.5px;
+    margin-bottom: 1rem;}
+ .menu{font-family: Comic Sans MS;
+    font-size: 2.5rem;
+    font-weight: 300;}
+ .menu a{text-decoration: none;
+    padding-bottom: 1.5px;
+    color:#2a4b7c;
+    transition: all 0.2 ease;}
+ .menu a.active{
+   text-decoration: underline;
+   text-decoration-color: #333;
+   text-underline-offset: 4px;
+   font-weight: bolder;
+ } 
+ .menu a:hover{text-decoration: underline;}
+ .menu ul{list-style-type: disc;
+    padding-left: 2.5rem;
+    margin:0;}
+ .menu li{margin:3.5rem 0;}  
+ .bg-video {position: absolute;
+     top: 50%;
+     left: 50%;
+     transform: translate(-50%, -50%);
+     min-width: 50%;
+     min-height: 40%;
+     width: auto; 
+     height:auto;
+     object-fit: cover;}
+ main.right{width:25%;
+    box-sizing:border-box;
+    padding:3rem;
+    gap:5rem;
+    display:flex;
+    flex-direction: column;
+    align-items:flex-end;
+    margin-left: auto;}
+ .card{width:100%;
+    max-width: 600px;
+    margin:0 auto;
+    overflow:hidden;
+    position:relative;}
+ .logo{
+   font-family: Cooper Black;
+    font-size: 2.5rem;
+     color:#111111;
+   width:100%;
+    display:block;
+    border-radius:5px;
+    height:200px;}   
+ .right-pic{width:100%;
+    display:block;
+    border-radius:8px;
+    height:auto;
+    transition:transform 0.3s ease;}
+ .card:hover .right-pic{
+    transform:scale(1.25);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+ }
+ .fixed-contact {
+  position: fixed;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 20px;
+  color: #333;
+  text-decoration: none;
+  padding: 2px 16px;
+  background: #eee;
+  border-radius: 20px;
+  z-index: 999;
+}
+ 
+ @media (max-width: 768px) {
+   body{display: block;}
+  header.left {
+    position: static;
+    width: 100%;
+    height: 20%;
+    padding: 3px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    align-items: center;
+    box-sizing: border-box;
+  }
+  header.left .brand {
+    background: none;
+    background-clip: unset;
+    color:#2a4b7c;
+    text-align: center;
+    margin: 0;
+  }
+  header.left .brand h1 {
+    font-size: 3.5rem;
+    margin: 0;
+  }
+  header.left .brand h2 {
+    font-size: 2.5rem;
+    margin: 0;
+  }
+  header.left .brand h3 {
+    font-size: 1.2rem;
+    margin: 0;
+  }
+  .menu {font-size: 0.3rem;}
+  header.left .menu ul {
+    display: flex;
+    justify-content: center;
+    gap: 1.2rem;
+    margin: 0;
+    padding: 4px;
+    list-style: none;
+    width: 100%;
+  }
+  header.left .menu ul li a {
+    font-size: 1rem;
+  }
+  header.left .logo{display: none;
+  }
+  section.video {
+    display: none;
+  }
+  main.right {
+   margin:0;
+   margin-top: 3px;
+   display:flex;
+   flex-direction: column;
+   gap:30px;
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+}

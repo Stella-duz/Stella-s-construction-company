@@ -1,0 +1,222 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body {background-color:#e6d2b7;
+     line-height: 1.6;}
+ .left{width:26%;
+     padding:1rem 1rem;
+     float:left;
+     border-right:3px solid #999;
+     height:100vh;} 
+ .rest{
+   width:74%;
+   max-width:1200px;
+   float:right;
+   box-sizing: border-box;
+   padding-top: 60px;
+   padding-left:40px;
+   display: flex;
+   flex-direction: column;
+   gap: 80px;
+ }    
+ h1 {font-family: Bradley Hand ITC;
+     font-size:4rem;
+     font-weight: 700;
+    background:linear-gradient(to right,#2a4b7c,#4a90e2);
+    background-clip: text;
+    color:transparent;
+     margin-bottom: 0.3rem;
+     text-align: center;
+     letter-spacing: 2px;}
+ h2 {font-family: Bradley Hand ITC;
+     font-size: 3.5rem;
+     font-weight: bold;
+    background:linear-gradient(to right,#2a4b7c,#4a90e2);
+    background-clip: text;
+    color:transparent;
+     margin-bottom: 1.3rem;
+     text-align: center;
+     letter-spacing:-0.1em;}
+ h3{font-family: Blackadder ITC;
+    color:#2A76E8;
+    font-weight: 300;
+    font-size:2.1rem;
+    letter-spacing: 0.5px;
+    margin-bottom: 1rem;}
+ .menu{font-family: Comic Sans MS;
+    font-size: 2.5rem;
+    font-weight: 300;}
+ .menu a{text-decoration: none;
+    padding-bottom: 1.5px;
+    color:#2a4b7c;
+    transition: all 0.2 ease;}
+ .menu a.active{
+   text-decoration: underline;
+   text-decoration-color: #333;
+   text-underline-offset: 4px;
+   font-weight: bolder;
+ } 
+ .menu a:hover{text-decoration: underline;}
+ .menu ul{list-style-type: disc;
+    padding-left: 2.5rem;
+    margin:0;}
+ .menu li{margin:3.5rem 0;}
+ .logo{font-family: Cooper Black;
+    font-size: 2.5rem;
+     color:#111111;}   
+
+ .team {
+   margin-top: 10px;
+   width:100%;
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+   justify-content: center;
+ }
+ .team h2 {
+   font-family: "MV Boli";
+   margin-bottom: 20px;
+   text-align: center;
+ }
+ .team-container {
+   display: flex;
+   justify-content: center;
+   gap:120px;
+   width:80%;
+ }
+ .boss, .team1, .team2, .team3 {
+   display: flex;
+   flex-direction: column; 
+   align-items: center; 
+   text-align: center;
+   width: 120px;
+ }
+ .pic {
+   width: 120px;
+   height: 120px;
+   border-radius: 50%;
+   overflow: hidden; 
+   border: 2px solid #ddd;
+   transition: all 0.3s ease;
+ }
+ .pic img {
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+ }
+ .text p {
+   margin-top: 8px;
+   font-size: 20px;
+   font-family: "MV Boli";
+   white-space: nowrap;
+ }
+ .boss .pic {
+   width: 140px;
+   height: 140px;
+   border-color: #666;
+ }
+ .boss:hover .pic,
+ .team1:hover .pic,
+ .team2:hover .pic,
+ .team3:hover .pic {
+   transform: scale(1.25);
+   border-color: #333;
+ }
+ .contact h2 {
+   font-family: "MV Boli";
+   margin-bottom: 20px;
+ }
+ .contact p{
+   margin-left: 10px;
+   font-family: "MV Boli";
+   font-size: 25px;
+   margin-bottom: 10px;}
+ .contact-table{
+    margin:30px auto;
+    border-collapse: collapse;
+    border:2px solid #eee;
+    padding:10px;
+ }  
+ .contact-table td{
+    border:1px solid #ddd;
+    padding:10px 15px;
+    font-family: "MV Boli";
+    font-size: 20px;
+     }
+ .contact-table button[type="reset"]{
+    font-family: "MV Boli";
+    padding:15px 15px;
+    align-items: center;
+    cursor:pointer;
+ }
+ .contact-table button:hover{
+        transform: scale(1.2);
+        transition: transform 0.5s ease 0s}
+
+@media (max-width: 768px) {
+  body{display: block;}
+  .left {
+    position: static;
+    width: 100%;
+    height: 20%;
+    padding: 3px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    align-items: center;
+    box-sizing: border-box;
+    border:none;
+  }
+  header.left .brand {
+    background: none;
+    background-clip: unset;
+    color:#2a4b7c;
+    text-align: center;
+    margin: 0;
+  }
+  .left .brand h1{
+    font-size: 3.5rem;
+    margin: 0;
+  }
+  .left .brand h2 {
+    font-size: 2.5rem;
+    margin: 0;
+  }
+  .left .brand h3 {
+    font-size: 1.2rem;
+    margin: 0;
+  }
+  .menu {font-size: 0.3rem;}
+  .left .menu ul {
+    display: flex;
+    justify-content: center;
+    gap: 1.2rem;
+    margin: 0;
+    padding: 4px;
+    list-style: none;
+    width: 100%;
+  }
+  .left .menu ul li a {
+    font-size: 1rem;
+  }
+  .left .logo{display: none;
+  }
+  .rest {
+   margin:0;
+   margin-top: 3px;
+   display:flex;
+   flex-direction: column;
+   gap:30px;
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+  .team-container{
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+    align-items: center;
+  }
+}
